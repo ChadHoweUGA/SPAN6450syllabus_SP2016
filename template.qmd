@@ -1,10 +1,10 @@
 ---
-title: A Course Syllabus
-subtitle: Built in Quarto + Typst
+title: SPAN 6450
+subtitle: Variación y sociolingüística en español
 header-left: A Course Syllabus
 header-right: Dept 1234
 author:
-  - name: "Christopher T. Kenny"
+  - name: "Chad Howe"
     email: email@university.edu
 format:
   ctk-syllabus-typst: default
